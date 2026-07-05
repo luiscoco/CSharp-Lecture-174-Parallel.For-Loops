@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Prompt03-IndexRanges/1.0.0": {
+        "dependencies": {
+          "ParallelForDemoCore": "1.0.0"
+        },
+        "runtime": {
+          "Prompt03-IndexRanges.dll": {}
+        }
+      },
+      "ParallelForDemoCore/1.0.0": {
+        "runtime": {
+          "ParallelForDemoCore.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Prompt03-IndexRanges/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ParallelForDemoCore/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

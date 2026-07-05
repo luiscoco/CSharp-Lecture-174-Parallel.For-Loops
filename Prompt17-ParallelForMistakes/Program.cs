@@ -1,0 +1,3 @@
+using ParallelForDemoCore;
+
+ParallelForMistakes.Run();
